@@ -9,3 +9,4 @@ Site: [zerofd.github.io](https://zerofd.github.io/)
 - **[llm-router](https://github.com/zerofd/llm-router)**: stdlib-only OpenAI-compatible role router and resumable bulk JSONL runner with a serial pilot gate, reply validation retries, and spend caps.
 - **[reddit-rail](https://github.com/zerofd/reddit-rail)**: stdlib-only CLI and stdio MCP server for searching Reddit and reading full comment trees via Arctic Shift with a local SQLite cache.
 - **[tuff-edit](https://github.com/zerofd/tuff-edit)**: Python, OpenCV, and `ffmpeg` pipeline that re-cuts a source video onto a reference edit's cut and beat grid.
+- **[trade-demo-engine](https://github.com/zerofd/trade-demo-engine)**: stdlib-only auditor that checks local business sites for mobile, SEO, and contact-form gaps and compiles static HTML previews.
