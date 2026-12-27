@@ -1,6 +1,6 @@
 ### zero
 
-Building C, Python, and local ML systems in London, UK.
+Building Python, C99, and local ML systems in London, UK.
 Index: [zerofd.github.io](https://zerofd.github.io/) · Contact: [zerofd@proton.me](mailto:zerofd@proton.me)
 
 - [skydive-linux](https://github.com/zerofd/skydive-linux) — Wayland/wlroots computer-use daemon in C99 (`-Werror`) and Python with an MCP server ([writeup](https://zerofd.github.io/skydive-linux/)).
