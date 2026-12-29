@@ -11,4 +11,3 @@ Index: [zerofd.github.io](https://zerofd.github.io/) · Contact: [zerofd@proton.
 #### Upstream
 
 - Merged: [`nalgeon/sqlean#180`](https://github.com/nalgeon/sqlean/pull/180) — C fix preserving `+Inf` in `var_remove()` when `m2` overflows instead of turning into `NaN`/`NULL`.
-- Reviewed: [`asg017/sqlite-vec#398`](https://github.com/asg017/sqlite-vec/pull/398) — C `vec0` fix closing SQLite blob handles and propagating write errors in `vec0_write_metadata_value()`.
